@@ -1,0 +1,720 @@
+body {
+  background-color: whitesmoke;
+}
+
+.homePage {
+  margin-top: 148px;
+}
+
+.contactPage {
+  margin-top: 148px;
+}
+
+.coursePage {
+  margin-top: 148px;
+}
+
+.aboutPage {
+  margin-top: 148px;
+}
+
+.footerPage {
+  background-color: #1a2d62;
+  color: white;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.loginPage {
+  margin-top: 148px;
+}
+
+.signupPage {
+  margin-top: 148px;
+}
+
+.homeOne {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-color: whitesmoke;
+  background-image: url("/public/img/home2.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.homeThree {
+  margin-top: 100px;
+}
+
+.homeFour {
+  margin-top: 100px;
+}
+
+.homeFive {
+  margin-top: 100px;
+}
+
+.homeSix {
+  margin-top: 100px;
+}
+
+.homeSeven {
+  margin-top: 100px;
+}
+
+.homeEight {
+  margin-top: 100px;
+}
+
+.homeNine {
+  padding-top: 50px;
+  width: 100%;
+  display: flex;
+  background-image: url(/public/img/section-bg-2.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.homeTen {
+  padding-top: 30px;
+}
+
+.homeEleven {
+  padding-top: 3px;
+}
+
+.homeTwelve {
+  padding-top: 20px;
+  width: 100%;
+  display: flex;
+  background-image: url(/public/img/section-bg-2.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.contactOne {
+  padding-top: 20px;
+  padding-bottom: 100px;
+  width: 100%;
+  display: flex;
+  background-image: url(/public/img/section-bg-2.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.contactThree {
+  margin-top: 150px;
+}
+
+.courseOne {
+  padding-top: 20px;
+  padding-bottom: 100px;
+  width: 100%;
+  display: flex;
+  background-image: url(/public/img/section-bg-2.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.courseTwo {
+  padding-top: 20px;
+}
+
+.aboutOne {
+  padding-top: 20px;
+  padding-bottom: 100px;
+  width: 100%;
+  display: flex;
+  background-image: url(/public/img/section-bg-2.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.aboutThree {
+  margin-top: 100px;
+}
+
+.aboutFour {
+  margin-top: 100px;
+}
+
+.aboutFive {
+  margin-top: 100px;
+}
+
+.aboutSix {
+  margin-top: 100px;
+}
+
+.aboutSeven {
+  margin-top: 100px;
+}
+
+.aboutEight {
+  margin-top: 100px;
+}
+
+.loginOne {
+  padding-top: 20px;
+}
+
+.signupOne {
+  padding-top: 20px;
+  padding-bottom: 100px;
+  width: 100%;
+  display: flex;
+  background-image: url(/public/img/section-bg-2.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.navbarStyle1 {
+  top: 0;
+  position: fixed;
+  width: 100%;
+  z-index: 1030;
+  height: 50px; 
+  background-color: #222;
+  display:flex;
+  justify-content:space-between;
+}
+
+.buttonNavbar1 {
+  background-color: #82B440;
+  border-color: #82B440;
+  width: 100px;
+  border-radius: 5px;
+}
+
+.buttonNavbar1:hover{
+  color: white;
+  background-color: #82B440;
+  border: none;
+  text-decoration: none;
+}
+
+.navbarStyle2 {
+  top: 0; 
+  position: fixed;
+  width: 100%;
+  z-index: 1029;
+  height: 100px; 
+  align-items: center;
+  text-align: center;
+}
+
+.btnLogin {
+  background-color: #2eca7f; 
+  color: white;
+  border: none;
+  border-radius: 30px;
+  width: 100px;
+  padding: 10px;
+}
+
+.btnLogin:hover {
+  background-color:#1a2d62; 
+  color: white;
+}
+
+.btnSignup {
+  background-color: white; 
+  color: #545454; 
+  border: 1px solid #545454;
+  border-radius: 30px;
+  width: 100px;
+  padding: 10px;
+}
+
+.btnSignup:hover {
+  background-color: #2eca7f; 
+  color: white;
+  border: #2eca7f;
+}
+
+.navbar .nav-link.dropdown-toggle:hover {
+  color: #2eca7f; 
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #2eca7f;
+  color: white;
+  text-decoration: none;
+}
+
+.contactLink:hover {
+  color: #2eca7f; 
+}
+
+.navbacIcons:hover {
+  color: #1a2d62;
+}
+
+.colorText1 {
+  color: #1a2d62;
+}
+
+.colorText2 {
+  color: #2eca7f;
+  text-decoration: underline;
+}
+
+.colorText3 {
+  color: #2eca7f;
+}
+
+.colorText4 {
+  color: #2eca7f;
+  text-decoration: none;
+}
+
+.colorText4:hover {
+  color: #1a2d62;
+}
+
+.containerHomeBox {
+  display: flex;
+  flex-wrap: wrap; 
+}
+
+.homeBox {
+  background-color: white;
+  flex: 1 1 30%; 
+  min-width: 280px; 
+  padding: 70px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.headingBox {
+  color: #1a2d62;
+}
+
+.btnBox {
+  color: #1a2d62;
+  background-color: white;
+  border: none;
+  font-size: large;
+  border-radius: 30px;
+}
+
+.btnBox:hover {
+  background-color: #2eca7f;
+  color: white;
+}
+
+.startLearning {
+  background-color: white;
+  box-shadow: 0 0 1px black;
+  padding: 20px;
+  margin: 10px;
+  flex: 1 1  30%;
+  margin-top: 50px;
+  min-width: 250px;
+  border-radius: 10px;
+}
+
+.btnSkills {
+  background-color: #2eca7f;
+  border: #2eca7f;
+  color: white;
+  border-radius: 20px;
+  width: 150px;
+  font-weight: bold;
+}
+
+.btnSkills:hover {
+  background-color: #1a2d62;
+  color: white;
+}
+
+.topCourses {
+  background-color: white;
+  box-shadow: 0 0 1px black;
+  position: relative;
+  border-top-left-radius: 3%; 
+  overflow: hidden; 
+}
+
+.textTop1 {
+  color: #1a2d62;
+  text-decoration: underline;
+}
+
+.textTop1:hover {
+  color: #2eca7f;
+}
+
+.textTop2 {
+  color: #1a2d62;
+}
+
+.textTop2:hover {
+  color: #2eca7f;
+}
+
+.btnTop {
+  background-color: #2eca7f;
+  border-color: #2eca7f;
+  font-weight: bold;
+  border-radius: 30px;
+  height: 50px;
+  width: 180px;
+}
+
+.btnTop:hover {
+  background-color: #1a2d62;
+}
+
+.boxAchievement {
+  background-color: white;
+  box-shadow: 0 0 1px gray;
+  border: none;
+  padding: 10px;
+  padding-left: 20px;
+  margin-top: 50px;
+}
+
+.videoImg {
+  background-image: url(/public/img/video.jpg);
+  background-size : cover;
+  background-position: "center";
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trustedCompany {
+  color: #2eca7f;
+  background-color: #E6F9E6;
+  text-align: center;
+  padding: 10px;
+  border-radius: 30px;
+  width: 50%;
+  margin: 0 auto;
+}
+
+.imgBox {
+  text-align: center;
+  padding: 50px;
+}
+
+.btnBest {
+  background-color: transparent ;
+  color: #1a2d62;
+  border: none;
+  font-size: large;
+  border-radius: 30px;
+}
+
+.btnBest:hover {
+  background-color: #2eca7f;
+  color: white;
+}
+
+.popularCourses {
+  background-color: white;
+  padding: 50px;
+  padding-top: 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 1px black;
+}
+
+.homeIcon {
+  background-color: #E6F9E6;
+  border-radius: 50px;
+  padding-top: 12px;
+  margin: 1px;
+  height: 30px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btnpoPularCourses {
+  background-color: #2eca7f;
+  border-color: #2eca7f;
+  text-align: center;
+  width: 130px;
+  height: 50px;
+}
+
+.btnpoPularCourses:hover {
+  background-color: #1a2d62;
+}
+
+.inputWithButton {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+
+.inputWithButton input {
+  width: 100%;
+  padding: 12px 100px 12px 15px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.inputWithButton button {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  background-color: #2eca7f;
+  color: white;
+  cursor: pointer;
+}
+
+.centerInput {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+}
+
+.blogOne {
+  background-color: white;
+  box-shadow: 0 0 1px black;
+}
+
+.textBlog:hover {
+  color :#2eca7f;
+}
+
+.containerBox {
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.contactBox {
+  background-color: white;
+  flex: 1 1 30%; 
+  min-width: 280px; 
+  padding: 70px;
+  box-shadow: 0 0 1px black;
+}
+
+form input {
+  height: 60px;       
+  font-size: 1.1rem; 
+}
+
+.btnForm {
+  background-color: #2eca7f;
+  border-radius: 30px;
+  color: white;
+  border: none;
+}
+
+.courseBox {
+  background-color: white;
+  box-shadow: 0 0 1px black;
+  position: relative;
+  border-top-left-radius: 3%; 
+  border-top-right-radius: 3%; 
+  overflow: hidden; 
+}
+
+.priceCircle {
+  position: absolute;
+  top: 10px;   
+  left: 10px; 
+  width: 60px;
+  height: 60px;
+  background-color: #2eca7f;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dropdownCourse {
+  background-color: whitesmoke;
+  border:1px solid black;
+  color: black;
+  width: 280px;
+  height: 40px;
+}
+
+.dropdownCourse:hover {
+  background-color: whitesmoke;
+  color: black;
+  border: 1px solid black;
+  touch-action: none;
+}
+
+.courseBtn {
+  background-color: #2eca7f;
+  border :none;
+  font-weight: bold;
+  border-radius: 5px;
+  width: auto;
+  color: white;
+  padding: 10px;
+  margin: 25px;
+}
+
+.courseIcon {
+  margin: 15px;
+  padding-bottom: 40px;
+}
+
+.textCourse:hover {
+  color: #2eca7f;
+}
+
+.aboutBox {
+  background-color: white;
+  padding: 30px;
+  box-shadow: 0 0 1px black;
+  border-radius: 10px;
+}
+
+.aboutBox:hover {
+  transform: scale(1.05); 
+}
+
+.aboutIcon {
+  background-color: #E6F9E6;
+  border-radius: 50px;
+}
+
+.aboutIcon2 {
+  background-color: wheat;
+  border-radius: 50px;
+}
+
+.teamBox {
+  background-color: white;
+  box-shadow: 0 0 1px black;
+  padding-bottom: 5px;
+  position: relative;
+}
+
+.teamBox:hover{
+  opacity: 0.7;
+}
+
+.teamSocial {
+  position: absolute;
+  top: 0;   
+  right: 10px; 
+  width: 50px;
+  background-color: #2eca7f;
+  color: white;
+  border-bottom-left-radius:50px ;
+  border-bottom-right-radius:50px;
+  padding-bottom: 20px;
+}
+
+.dropdownQuestion {
+  background-color: white;
+  color: #1a2d62;
+  font-weight: bold;
+  border: 1px solid black;
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  margin-top: 50px;
+}
+
+.dropdownAnswer {
+  background-color: white;
+  font-weight: normal;
+  text-align: center;
+  color: black;
+}
+
+.footerIcons:hover {
+  color: #2eca7f;
+}
+
+.foterList:hover {
+  color: #2eca7f;
+}
+
+.btnFooter {
+  background-color: #1a2d62;
+  border: none;
+  color: white;
+  font-size :medium;
+}
+
+.btnFooter:hover {
+  color: #2eca7f;
+  text-decoration: underline;
+}
+
+.loginBox {
+  background-color: white;
+  box-shadow: 0 0 1px black;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.loginBox2 {
+  background-color: aqua;
+  padding: 20px;
+  border-radius: 10px;
+  align-items: center;
+  list-style: none;
+}
+
+.loginList {
+  list-style: none;
+}
+
+.formBLogin {
+  background-color: #2eca7f;
+  color: white;
+  padding: 5px;
+  border: none;
+  padding-right: 100px;
+  padding-left: 100px;
+  border-radius: 5px;
+}
+
+.signupAccess {
+  text-align: center;
+  padding-top: 50px;
+}
+
+.notFound {
+  margin-top: 250px;
+  height: 70vh;
+  color: red;
+  font-weight: bolder;
+}
+
+.firstBox {
+  background-color: white;
+  margin: 0 auto;
+  text-align: center;
+  width: 155px;  
+  padding: 10px;  
+  border-radius: 10px; 
+}
+
+.firstBoxs {
+  background-color: white;
+  margin: 0 auto;
+  text-align: center;
+  width: 250px;  
+  padding: 10px;  
+  border-radius: 10px; 
+}
